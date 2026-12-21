@@ -984,6 +984,7 @@ class Scratch3ML2ScratchBlocks {
 
     for (let label in confidences) {
       if (confidences[label] > topConfidence) {
+        topConfidence = confidences[label];
         topConfidenceLabel = label;
       }
     }
